@@ -59,6 +59,7 @@ Afin d'identifier le réel problème regardons le fichier de configuration du r�
 
 <img width="819" height="575" alt="Capture d&#39;écran 2025-11-26 225824" src="https://github.com/user-attachments/assets/cfdfc45d-7393-46f4-bd13-10cf2575312c" />
 
+
 On peut observer que la configuration de la zone woodytoys n'a pas été faite. Ce qui cause le Bug. 
 
 # Proposition de solution 
