@@ -19,6 +19,7 @@ Dans une entreprises, les employés savent consulter leurs emails via mutt, mais
 au lancement de mutt comme le montre la capture, Nous pouvons lire le message de tutu qui dit "hello toto" et le message de toto "hello TUtu" qui n'as pas été envoyé.
 Lorsqu'on essaie de renvoyer le message, on obtient le message suivant : 
 <img width="803" height="60" alt="Capture d&#39;écran 2025-12-20 164026" src="https://github.com/user-attachments/assets/38203c1d-23dd-4b44-be55-87df713b0b37" />
+
 * Analysons la trace wireshark
 
 <img width="1134" height="262" alt="image" src="https://github.com/user-attachments/assets/21ff0bba-d5a3-45b0-ae37-67d597d951ef" />
