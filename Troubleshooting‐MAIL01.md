@@ -15,6 +15,7 @@ Les machines utilisées disposent toutes d’un système d’exploitation Linux 
 * lancement du SOA : named &
 * lancement du logiciel postfix (pour le transfert de mail) : postfix start 
 * lancement du logiciel dovecot (pour la consultation de mail): dovecot
+
 ## Envoie de mail 
 
 * On commence par s'identifier en tant que toto sur la machine directeur 
@@ -29,7 +30,7 @@ Les machines utilisées disposent toutes d’un système d’exploitation Linux 
 
 
 Au lancement de mutt comme le montre la capture ci-dessus , Nous pouvons lire le message de tutu qui dit "hello toto" et le message de toto "hello TUtu" qui n'as pas été envoyé.
-Lorsqu'on essaie de renvoyer le message, on obtient le message suivant : 
+Lorsqu'on essaie de renvoyer le message, on obtient le message d'erreur suivant : 
 
 <img width="803" height="60" alt="Capture d&#39;écran 2025-12-20 164026" src="https://github.com/user-attachments/assets/38203c1d-23dd-4b44-be55-87df713b0b37" />
 
