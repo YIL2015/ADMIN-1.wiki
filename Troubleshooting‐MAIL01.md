@@ -78,7 +78,7 @@ Allons vérifier chez tutu s'il a bien reçu les mails de toto
 
 <img width="812" height="160" alt="image" src="https://github.com/user-attachments/assets/4a877ba2-4f13-40a9-8cda-161641c7cf5a" />
 
-On constate que les mails que envoyés sont bien arrivés, la preuve la date de réception est la date a laquelle je rédige ce rapport. 
+On constate que les mails envoyés sont bien arrivés, la preuve la date de réception est la date a laquelle je rédige ce rapport. 
 
 <img width="811" height="240" alt="image" src="https://github.com/user-attachments/assets/5b961aec-8149-4d60-9771-7addb3484f10" />
 
