@@ -74,7 +74,7 @@ Lorsque dans le fichier de configuration on modifie le réseau autorisé, et que
 
 Le message a bien été envoyé
 
-Allons vérifier chez toto s'il a bien reçu les mails de toto 
+Allons vérifier chez tutu s'il a bien reçu les mails de toto 
 
 <img width="812" height="160" alt="image" src="https://github.com/user-attachments/assets/4a877ba2-4f13-40a9-8cda-161641c7cf5a" />
 
